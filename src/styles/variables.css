@@ -1,0 +1,47 @@
+:root {
+  /* Colors - Dark Theme (Default) */
+  --bg-primary: #1e1e1e;
+  --bg-secondary: #252526;
+  --bg-tertiary: #333333;
+  --bg-hover: #2a2d2e;
+  
+  --text-primary: #cccccc;
+  --text-secondary: #9da5b4;
+  --text-accent: #007acc;
+  
+  --border-color: #3e3e42;
+  --input-bg: #3c3c3c;
+  
+  --accent-color: #0e639c;
+  --accent-hover: #1177bb;
+
+  /* Status Colors */
+  --success: #6a9955;
+  --warning: #cca700;
+  --error: #f48771;
+
+  /* Layout */
+  --sidebar-width: 250px;
+  --header-height: 40px;
+  --footer-height: 22px;
+  --terminal-height: 200px; /* Initial height */
+
+  /* Typography */
+  --font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  --font-mono: 'Consolas', 'Courier New', monospace;
+  --font-size-sm: 12px;
+  --font-size-md: 14px;
+}
+
+body.light {
+  /* Light Theme Overrides */
+  --bg-primary: #ffffff;
+  --bg-secondary: #f3f3f3;
+  --bg-tertiary: #e5e5e5;
+  --bg-hover: #e8e8e8;
+  
+  --text-primary: #333333;
+  --text-secondary: #666666;
+  --border-color: #e0e0e0;
+  --input-bg: #ffffff;
+}
